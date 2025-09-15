@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: TEST        # Schema where your raw tables exist
+    database: DEMO      # Snowflake database name
+
+    tables:
+      - name: SALES
+      - name: CUSTOMERS
+      - name: ORDERS
+      - name: PRODUCTS
